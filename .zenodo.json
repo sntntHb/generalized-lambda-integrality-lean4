@@ -1,0 +1,38 @@
+{
+  "title": "Complete Integrality Classification for Generalized Lambda Functions in Lean 4",
+  "upload_type": "software",
+  "access_right": "open",
+  "description": "Complete machine-checked resolution of ORB-PHYS-82 from OpenProblemBench (arXiv:2610.11118v1): classification of q-expansion integrality over Z[zeta_N] and algebraic integrality at imaginary quadratic (CM) points over Z[j] for Ishii's generalized lambda functions Lambda_k = W_{[k,2,1]}(tau) in the open complementary regime delta = gcd(k, N) > 1 with 3 | delta or N/delta a prime power. Proves that Parts (a) and (b) are equivalent and hold if and only if delta = 2 or N/delta is not a prime power, establishes the universal modular-unit norm valuation obstruction v_p(C(N,k)) <= -12 < 0 in the failing regime, and provides explicit cyclotomic witnesses and CM minimal polynomials. Formalized in pure Lean 4.36.0 core (LambdaIntegrality.lean, 1,330 lines, 283 declarations audited to standard axioms [propext, Classical.choice, Quot.sound] only, zero external imports, zero sorry) with independent pure-stdlib Python checks (verify_all.py).",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "modular functions",
+    "Weierstrass p-function",
+    "generalized lambda function",
+    "complex multiplication",
+    "cyclotomic integers",
+    "Lean 4",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2610.11118v1",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1110.4429",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1110.6489",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

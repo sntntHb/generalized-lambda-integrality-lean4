@@ -1,6 +1,10 @@
 # Complete Integrality Classification for Generalized Lambda Functions (`ORB-PHYS-82` / `ARXC-30110`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24699715.svg)](https://doi.org/10.5281/zenodo.24699715)
 [![Unsolved Science PR #2937](https://img.shields.io/badge/unsolved--science-PR%20%232937-blue)](https://github.com/Okidoki9903/unsolved-science/pull/2937)
+
+- **Zenodo Archive (v1.0.0):** [https://doi.org/10.5281/zenodo.24699715](https://doi.org/10.5281/zenodo.24699715) ([Record 24699715](https://zenodo.org/records/24699715))
+- **Concept DOI (all versions):** [https://doi.org/10.5281/zenodo.24699714](https://doi.org/10.5281/zenodo.24699714)
 
 A **self-contained pure Lean 4 (`v4.36.0`) core formalization** and standalone mathematical paper resolving **ORB-PHYS-82** from **OpenProblemBench** (`ARXC-30110`, [`arXiv:2610.11118v1`](https://arxiv.org/abs/2610.11118v1)): the complete integrality classification for Ishii's generalized lambda modular functions
 $$\Lambda_k(\tau) = W_{[k,2,1]}(\tau) = \frac{\wp(k/N; L_\tau) - \wp(1/N; L_\tau)}{\wp(2/N; L_\tau) - \wp(1/N; L_\tau)}$$

@@ -1,5 +1,7 @@
 # Complete Integrality Classification for Generalized Lambda Functions (`ORB-PHYS-82` / `ARXC-30110`)
 
+[![Verify Lean 4](https://github.com/sntntHb/generalized-lambda-integrality-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/generalized-lambda-integrality-lean4/actions/workflows/verify.yml)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24699715.svg)](https://doi.org/10.5281/zenodo.24699715)
 [![Unsolved Science PR #2937](https://img.shields.io/badge/unsolved--science-PR%20%232937-blue)](https://github.com/Okidoki9903/unsolved-science/pull/2937)
 
